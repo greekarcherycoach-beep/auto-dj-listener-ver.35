@@ -1,0 +1,6 @@
+-keep class androidx.media3.** { *; }
+-dontwarn androidx.media3.**
+-keep class com.journeyapps.barcodescanner.** { *; }
+-dontwarn com.google.zxing.**
+-keepattributes JavascriptInterface
+-keepclassmembers class com.djape1.player.AdminActivity$Bridge { @android.webkit.JavascriptInterface <methods>; }
